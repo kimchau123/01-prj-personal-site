@@ -48,9 +48,24 @@ nav a{
 }
 
 nav a:hover{
-    color:#5B5FEF;
+    color:#4c50c3;
 }
 
+.view{
+    display:block;
+    width:max-content;
+    display:block;
+    width:max-content;
+    margin-top:15px;
+    background:#5B5FEF;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+}
 /* Hero */
 
 .hero{
@@ -88,6 +103,16 @@ nav a:hover{
 .card h2{
     margin-bottom:20px;
     color:#5B5FEF;
+}
+
+#projects h3{
+    margin-bottom:10px;
+    font-size:28px;
+}
+
+#projects p{
+    line-height:1.5;
+    margin-bottom:5px;
 }
 
 /* Skills */
